@@ -18,3 +18,4 @@ Offer 3 or 4 that suit the footage, recommended first, each as one line: name, t
 - Text on the accent colour must stay readable (check contrast 4.5:1); on yellow or lime use the dark text colour.
 - Captions over a busy picture get the outline-and-shadow or the solid box from the theme, never thin text.
 - A theme picked from someone's reference pictures is a lookalike in colour and mood, never a copy of another creator's logo, mascot or exact layout.
+- Some creators want no purple at all and a plain white background (creator note, 2026-11-15); check design.md before using Pastel Pop's lavender.

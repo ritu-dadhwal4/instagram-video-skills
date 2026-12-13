@@ -17,3 +17,6 @@ description: Stage 8 (before render). Use for the final polish pass on a short v
 ## Rules
 - Polish never changes the meaning or removes an approved line.
 - Any timing change here sends the edit back through cut-audit and caption-align.
+
+- Hook text overlay is fully on screen from frame 0 and holds for the whole hook; never pop it in word by word like a caption (a small pulse on the spoken word is fine). *Why: creator note on the Claude-free reel, 2026-11-17: "how will the user remain sticky?"*
+- When the creator names a specific thing (a condition, a form, a website, their own tool), show that exact thing and mark it: yellow marker/underline on the lines being read, orange box + tag on their own work, blur the rest. A static screen with no highlight is not enough. Use the creator's own products (e.g. aboveyellow.com pages) over generic drawings. *Why: same note.*

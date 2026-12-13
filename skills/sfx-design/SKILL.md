@@ -18,3 +18,6 @@ description: Stage 7. Use to place sound effects and music - a sound for each th
 - Never the same effect twice in a row; rotate 2 or 3 variants.
 - At most one effect every 1.5 seconds.
 - Only sounds with a licence recorded in `assets/sfx/SOURCES.md`.
+- Keep the hook light: at most one effect in the first 3 seconds (e.g. one impact on the hook's key word), no stacked crackle + impact + pop. *Why: creator note on the Claude vs ChatGPT reel, 2026-11-11: "too much sound effects in the beginning".*
+- When items are added to a stack/list on screen ("raw video + reference video + clips"), give each add an audible phone-tap click (double click), and use a beep on button presses; check on the finished file that they peak clearly above the voice in the 2 kHz+ band. *Why: creator note, 2026-11-15: "beep sound is not there… click click click mobile sound is not there".*
+- Music for talking-head reels is energetic (≈120-130 BPM, drop right after the hook), not a soft lo-fi bed. *Why: creator note, 2026-11-17: "I need some energetic sound."*

@@ -135,6 +135,30 @@ def sc_comment_bubble(b):
     for k in range(3): s += b.circ(32 + k * 18, 42, 5, CC, CC, 1)
     return s
 
+def sc_board_journey(b):
+    # a whiteboard: a spine of seven stops, done = green, now = yellow, next = white
+    s = b.rect(2, 2, 96, 96, WHITE, GRYm, rx=3) + b.line(20, 10, 20, 92, 2)
+    for k in range(7):
+        v = 10 + k * 13.6
+        fill, st = (GRN, GRNm) if k < 2 else ((YEL, YELm) if k == 2 else (WHITE, CC))
+        s += b.circ(20, v, 4, fill, st, 1.5) + b.rect(32, v - 3.5, [44, 36, 52, 30, 40, 34, 46][k], 7, fill, st, rx=1.5, sw=1.2)
+    return s
+def sc_hook_variants(b):
+    # one body, many openings: four mini phones with different tops, same bottom
+    s = ""
+    for k, fl in enumerate([(BLUE, BLUEm), (PEACH, PEACHm), (GRN, GRNm), (YEL, YELm)]):
+        u = 2 + k * 25
+        s += b.rect(u, 6, 21, 88, GRY, GRYm, rx=3, sw=1.5) + b.rect(u + 2, 10, 17, 34, fl[0], fl[1], rx=1.5, sw=1.5)
+        s += b.rect(u + 2, 50, 17, 40, PUR, PURm, rx=1.5, sw=1.5)
+    return s
+def sc_idea_to_script(b):
+    s = b.rect(2, 10, 38, 26, YEL, YELm, rx=5) + b.poly([(10, 36), (8, 46), (20, 36)], YEL, YELm)
+    s += b.line(8, 20, 32, 20, 2) + b.line(8, 28, 26, 28, 1.5)
+    s += b.arrow(44, 40, 56, 40)
+    s += b.poly([(60, 8), (86, 8), (98, 20), (98, 92), (60, 92)], WHITE, GRYm)
+    for k, ln in enumerate([28, 22, 30, 18, 26, 20]): s += b.line(66, 24 + k * 11, 66 + ln, 24 + k * 11, 1.5)
+    return s
+
 SCENES = {k[3:].replace("_", "-"): v for k, v in globals().items() if k.startswith("sc_")}
 
 def camera(x, y, w, h, shape="rect"):

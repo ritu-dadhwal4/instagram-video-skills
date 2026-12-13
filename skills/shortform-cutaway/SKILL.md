@@ -19,3 +19,5 @@ description: Stage 1 rough cut. Use to turn raw talking footage into a clean cut
 - Never cut inside a word to save time.
 - Keep their meaning: do not remove a line that a later line refers to.
 - Then run cut-audit. A rough cut is not done until the audit passes.
+- Ask before removing anything: if the creator wants the whole take, keep the raw file untouched (no dropped lines, no silence removal, no speed change) and skip this stage. Never speed up speech to hit a target length; it changes how the voice sounds. *Why: creator note on the "Claude runs my reels" reel, 2026-11-15: "you have changed my voice and you have cut the clip… raw is 43 s, edited is 33 s".*
+- "Cut the silences" means only that: remove pauses (find them in the audio, not only from word gaps — aligned word timings can run together), keep every word and line, never change speed. *Why: creator note 2026-11-15: "cut the silences. Don't speed up".*
