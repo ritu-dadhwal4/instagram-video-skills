@@ -28,3 +28,5 @@ description: The motion-graphics kit. Use whenever an edit needs animation - how
 - Things enter with motion and leave with a cut.
 - Build in the editor chosen in the brief: HyperFrames (default; use the hyperframes skills, keep one element kind per track so the Studio timeline stays editable), Remotion (use the remotion skills), or Palmier Pro (through its MCP tools). Animate from frame numbers or a paused timeline, never free-running CSS transitions.
 - New move needed? Add it here first, with its reason, then use it.
+- Read the creator's own brand system before picking an accent (for AboveYellow: DESIGN_SYSTEM.md, sunset-gold #F5A623, butter #FFE27A, ink #18181b, Inter). A theme accent that is not the brand colour gets rejected. *Why: creator note 2026-11-15: "why are we using pink when it is not a brand colour of AboveYellow".*
+- A screen card shown as a still must keep moving in sync with the words (a highlighter sweeping the lines being described, a pan across the items listed); a still that only drifts reads as lag. *Why: creator note 2026-11-15: "there's a lot of lag when you're talking about this generates a script…".*

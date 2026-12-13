@@ -53,3 +53,6 @@ When `design.md` names a caption look and colours, offer that first and build ca
 - Max 2 lines. Highlight only the one keyword per chunk.
 - A caption never stays on screen across a cut to a different sentence.
 - Numbers as digits ($9, not "two forty nine").
+- Never leave one sentence-ending word as its own caption at a cut; join it to the line before (5 words is fine). Words whisper timestamps inside a removed pause start after the cut. *Why: reviewer on the Claude vs ChatGPT reel, 2026-11-11: "when" and "apps" never showed because their one-word captions fell on a cut.*
+- Highlight EVERY word as it is spoken (karaoke: the current word lights up, then the next), not just one keyword per chunk, unless the creator asks for keywords only. For Hinglish speech, use real English word times where she speaks English and spread the rest across the line. *Why: creator note on the 6 AI skills reel, 2026-12-08: "whatever I am speaking, that should get highlighted".*
+- Captions run to the very last frame, the CTA hold included, and never drop out because a CTA card says the same words. *Why: same note: "at the end the caption suddenly disappears".*
